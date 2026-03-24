@@ -17,7 +17,7 @@ This project focuses on understanding and analyzing the distribution of data usi
 
 ## 🛠️ Tools & Libraries Used
 
-* Python 🐍
+* Python 
 * Pandas
 * NumPy
 * Matplotlib
